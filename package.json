@@ -1,0 +1,14 @@
+{
+"name": "mishal-text-gif-api",
+"version": "1.0.0",
+"description": "Random Animated Text GIF API",
+"main": "server.js",
+"scripts": {
+"start": "node server.js"
+},
+"dependencies": {
+"express": "^4.21.2",
+"sharp": "^0.33.5",
+"gifenc": "^1.0.3"
+}
+}
